@@ -99,6 +99,20 @@ kotlin {
     }
 }
 
+val mainClassPath = "com.debug.window.sample.MainKt"
+
+compose.desktop {
+    application {
+        mainClass = mainClassPath
+
+        nativeDistributions {
+            targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
+            packageName = "compose-desktop-demo"
+            packageVersion = "1.0.0"
+        }
+    }
+}
+
 android {
     namespace = "com.debug.window.sample"
     compileSdk = 36

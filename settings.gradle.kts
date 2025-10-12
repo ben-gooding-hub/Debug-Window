@@ -13,6 +13,10 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "multiplatform-library-template"
-include(":library")
-include(":composeSample")
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+rootProject.name = "debug-window"
+include(
+    ":library",
+    ":composeSample"
+)
