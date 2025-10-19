@@ -14,8 +14,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.debug.window.library.DebugWindowContainer
-import com.debug.window.library.DefaultDebugWindow
+import io.github.ben.gooding.hub.DebugWindowContainer
+import io.github.ben.gooding.hub.DefaultDebugWindow
 import com.debug.window.sample.LogProvider
 import com.debug.window.sample.Logger
 import com.debug.window.sample.isDesktop

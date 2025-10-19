@@ -6,7 +6,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.androidLibrary)
-    alias(libs.plugins.vanniktech.mavenPublish)
+    alias(libs.plugins.mavenPublish)
     alias(libs.plugins.jetbrains.compose)
     alias(libs.plugins.compose.compiler)
 }
@@ -46,7 +46,7 @@ kotlin {
 }
 
 android {
-    namespace = "io.github.ben-gooding-hub"
+    namespace = "io.github.ben.gooding.hub"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
     defaultConfig {
         minSdk = libs.versions.android.minSdk.get().toInt()
@@ -70,18 +70,21 @@ mavenPublishing {
 
     signAllPublications()
 
-    coordinates(group.toString(), "library", version.toString())
+    coordinates(
+        groupId = "io.github.ben-gooding-hub",
+        "debug-window",
+        "0.0.1-alpha"
+    )
 
     pom {
-        name = "My library"
+        name = "Debug Window"
         description = "A library."
-        inceptionYear = "2024"
-        url = "https://github.com/kotlin/multiplatform-library-template/"
+        inceptionYear = "2025"
+        url = "https://github.com/ben-gooding-hub/Debug-Window"
         licenses {
             license {
-                name = "XXX"
-                url = "YYY"
-                distribution = "ZZZ"
+                name = "Apache License 2.0"
+                url = "https://github.com/ben-gooding-hub/Debug-Window"
             }
         }
         developers {

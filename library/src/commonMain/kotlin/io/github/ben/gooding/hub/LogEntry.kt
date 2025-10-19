@@ -1,4 +1,4 @@
-package com.debug.window.library
+package io.github.ben.gooding.hub
 
 enum class LogType {
     INFO,

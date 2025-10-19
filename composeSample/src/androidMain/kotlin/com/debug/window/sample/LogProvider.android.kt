@@ -1,6 +1,6 @@
 package com.debug.window.sample
 
-import com.debug.window.library.LogEntry
+import io.github.ben.gooding.hub.LogEntry
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 

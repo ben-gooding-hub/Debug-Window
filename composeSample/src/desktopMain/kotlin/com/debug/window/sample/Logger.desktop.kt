@@ -1,7 +1,7 @@
 package com.debug.window.sample
 
-import com.debug.window.library.LogEntry
-import com.debug.window.library.LogType
+import io.github.ben.gooding.hub.LogEntry
+import io.github.ben.gooding.hub.LogType
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 

@@ -1,4 +1,4 @@
-package com.debug.window.library
+package io.github.ben.gooding.hub
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
